@@ -87,14 +87,15 @@ img {
 
 .primary-btn {
     a {
-        padding: 12px 30px;
-        font-size: 18px;
+        padding: 12px 20px;
+        font-size: 14px;
         border: none;
-        background: #073c8b;
+        background: #073c8b !important;
         color: #fff;
         cursor: pointer;
         transition: all .4s linear;
-        display: inline-block
+        display: inline-block;
+        margin-top: 10px;
     }
 }
 
@@ -443,7 +444,7 @@ header {
     gap: 20px;
 }
 .fleets .card{
-    height: 450px;
+    /* height: 450px; */
 background: linear-gradient(135deg, #e1e9f5, #f0f4fa);
     box-shadow: 0px 0px 15px #888888;
 }
@@ -479,7 +480,7 @@ background: linear-gradient(135deg, #e1e9f5, #f0f4fa);
 }
 
 .services {
-    background: linear-gradient(rgb(0 0 0 / .5), rgb(0 0 0 / .5)), url(../upload/other/service-banner.avif);
+    background: linear-gradient(rgb(0 0 0 / .5), rgb(0 0 0 / .5)), url(../upload/fleet/Black-Stretch-Hummer-Limo.jpg);
     background-attachment: fixed;
     background-position: center;
     background-size: cover;
@@ -1328,16 +1329,32 @@ background: linear-gradient(135deg, #e1e9f5, #f0f4fa);
     .fleet-content {
         margin-top: -82px;
 
-        .img-box {
-            img {
-                max-width: 100%
-            }
-        }
+      
     }
     .fleet-item{
         flex-direction: column;
         gap: 20px;
     }
+/* ===== FIX FLEET IMAGE ISSUE ===== */
+
+.fleet-content .container {
+    display: block !important;
+}
+
+.fleet-content .img-box {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    height: 100px;
+}
+
+.fleet-content .img-box img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    display: block;
+}
 
 .fleet-item p{
     font-size: 14px;
